@@ -1,0 +1,53 @@
+{
+  "template": {
+    "slug": "link-in-bio",
+    "title": "LittleLink",
+    "kind": "Link in bio website",
+    "description": "Make one page for your favorite links. Replace the sample radio club with your name, avatar and destinations.",
+    "homepage": "https://github.com/sethcottle/littlelink",
+    "tags": [
+      "Websites",
+      "Creator tools",
+      "Portfolio"
+    ],
+    "overview": {
+      "about": "Radio June is a fictional listening club built on LittleLink’s HTML and CSS layout. Its five links open music resources or an email draft. The record illustration and icons are original SVGs. This edition uses system fonts and needs no JavaScript.",
+      "useCases": [
+        "Share a creator profile",
+        "Collect projects, playlists or club links"
+      ],
+      "includes": [
+        "One featured link and four secondary links",
+        "Editable vector artwork",
+        "Mobile layout and keyboard focus styles"
+      ]
+    },
+    "faq": [
+      {
+        "question": "How do I add a button?",
+        "answer": "Duplicate an anchor inside nav in index.html. Change its href, text and inline icon. The first link gets the featured color."
+      },
+      {
+        "question": "What should I replace before sharing?",
+        "answer": "Change the example email address, display name, title, description and links in index.html. Replace record.svg if you want a different avatar."
+      }
+    ],
+    "cover": {
+      "path": "docs/art/cover.webp",
+      "caption": "LittleLink preview"
+    },
+    "screenshots": [
+      {
+        "path": "docs/art/desktop.webp",
+        "caption": "Radio June record avatar and music links"
+      },
+      {
+        "path": "docs/art/mobile.webp",
+        "caption": "Single-column links on a phone"
+      }
+    ]
+  },
+  "workspace": {
+    "runtime": "worker"
+  }
+}

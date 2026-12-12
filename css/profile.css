@@ -1,0 +1,51 @@
+:root {
+  --ink: #241634;
+  --paper: #efe7ff;
+  --accent: #ffed84;
+}
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Helvetica Neue", Arial, sans-serif;
+}
+.container {max-width: 470px;}
+.avatar {margin-bottom: 18px;}
+h1 {
+  font: italic bold clamp(42px, 8vw, 62px)/1 Georgia, serif;
+  letter-spacing: -.065em;
+  margin-bottom: 14px;
+}
+.container p {font-size: 17px; line-height: 1.35; margin-bottom: 28px;}
+.button {
+  width: 100%;
+  min-height: 58px;
+  background: #fffdfa;
+  color: var(--ink);
+  border: 2px solid;
+  border-radius: 18px;
+  box-shadow: 3px 3px var(--ink);
+  justify-content: flex-start;
+  text-align: left;
+  font-size: 17px;
+  padding-inline: 20px;
+  margin-bottom: 14px;
+}
+.button:first-child {background: var(--accent);}
+.button:hover, .button:focus-visible {background: #ffaf89; color: var(--ink);}
+.button::after {content: "↗"; margin-left: auto; font-size: 20px;}
+.icon {
+  width: 22px;
+  height: 22px;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 1.9;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  margin-right: 14px;
+}
+footer {margin: 16px 0 32px; font-size: 14px;}
+footer a {color: inherit;}
+@media (max-width: 480px) {
+  .container {width:100%; padding-top:32px;}
+  .button {font-size:16px; padding-inline:14px;}
+}

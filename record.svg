@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144">
+<circle cx="72" cy="72" r="72" fill="#241634"/>
+<g stroke="#77618d" fill="none">
+<circle cx="72" cy="72" r="66"/>
+<circle cx="72" cy="72" r="60"/>
+<circle cx="72" cy="72" r="54"/>
+<circle cx="72" cy="72" r="48"/>
+</g>
+<path fill="#d6bfff" opacity=".55" d="M72 72L9 44A69 69 0 0 1 40 11ZM72 72l63 28a69 69 0 0 1-31 33Z"/>
+<circle cx="72" cy="72" r="40" fill="#ff8054"/>
+<path fill="#ffeb76" d="M72 34L78 58L96 45L86 66L110 72L86 78L96 99L78 86L72 110L66 86L48 99L58 78L34 72L58 66L48 45L66 58Z"/>
+<circle cx="72" cy="72" r="6" fill="#241634"/>
+</svg>
